@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Henrique Simões · Desenvolvimento web e desktop</title>
+  <meta name="description" content="Portefólio de Henrique Simões, finalista de Gestão e Programação de Sistemas Informáticos. Aplicações web e desktop em JavaScript, TypeScript e Node.js." />
+  <meta name="theme-color" content="#1d4ed8" />
+  <meta property="og:title" content="Henrique Simões · Desenvolvimento web e desktop" />
+  <meta property="og:description" content="Aplicações web e desktop em JavaScript, TypeScript e Node.js." />
+  <meta property="og:image" content="assets/projetos/escolar-admin.webp" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip" href="#conteudo">Saltar para o conteúdo</a>
+
+  <header class="topbar">
+    <div class="wrap topbar__inner">
+      <a href="#inicio" class="brand" aria-label="Início">
+        <span class="brand__mark">HS</span>
+        <span class="brand__name">Henrique Simões</span>
+      </a>
+      <button class="menu-btn" aria-expanded="false" aria-controls="nav" aria-label="Abrir menu">
+        <span></span><span></span>
+      </button>
+      <nav id="nav" class="nav">
+        <a href="#projetos">Projetos</a>
+        <a href="#percurso">Percurso</a>
+        <a href="#competencias">Competências</a>
+        <a href="#contacto" class="nav__cta">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <!-- ============ INÍCIO ============ -->
+    <section id="inicio" class="hero">
+      <div class="wrap hero__grid">
+        <div class="hero__text">
+          <p class="pill"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V21h-6v-6H9v6H3z"/></svg> Disponível para trabalho remoto</p>
+          <h1>Henrique Simões</h1>
+          <p class="hero__role">Estudante de GPSI · Desenvolvimento web e desktop</p>
+          <p class="hero__lead">
+            Finalista do curso profissional de Gestão e Programação de Sistemas Informáticos.
+            Desenvolvo aplicações web e desktop em <strong>JavaScript</strong>, <strong>TypeScript</strong>
+            e <strong>Node.js</strong>, da base de dados à interface, e publico os meus projetos no GitHub.
+            Procuro integrar uma equipa de desenvolvimento de software.
+          </p>
+          <div class="hero__actions">
+            <a href="#projetos" class="btn btn--primary">Ver projetos</a>
+            <a href="mailto:henriquesimoes2008@gmail.com" class="btn btn--ghost">Enviar email</a>
+            <a href="https://github.com/duenke324" class="btn btn--ghost" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+          <dl class="stats">
+            <div><dt>5</dt><dd>projetos completos</dd></div>
+            <div><dt>2</dt><dd>apps web e desktop publicadas</dd></div>
+            <div><dt>2027</dt><dd>conclusão do curso</dd></div>
+          </dl>
+        </div>
+        <figure class="hero__shot">
+          <div class="window">
+            <div class="window__bar"><i></i><i></i><i></i><span>Sistema de Gestão Escolar · Projeto PAP</span></div>
+            <img src="assets/projetos/escolar-admin.webp" alt="Painel de administração do Sistema de Gestão Escolar com totais de alunos, turmas e faltas por justificar" width="1568" height="713" />
+          </div>
+          <div class="window window--float">
+            <img src="assets/projetos/remind-claro.webp" alt="App Remind com uma página de notas em blocos" width="1280" height="820" />
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ ÁREAS DE FOCO ============ -->
+    <section class="section section--tight">
+      <div class="wrap">
+        <ul class="focus">
+          <li><span class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/></svg></span>Trabalhar com e através de IA</li>
+          <li><span class="ico"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H8l-4 4z"/></svg></span>Engenharia de prompts</li>
+          <li><span class="ico"><svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span>IA aplicada ao dia a dia</li>
+          <li><span class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span>Websites completos, com qualquer front-end</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ PROJETOS ============ -->
+    <section id="projetos" class="section">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="eyebrow">Projetos</p>
+          <h2>Software real, a funcionar</h2>
+          <p class="section__sub">Todas as imagens são capturas de ecrã das aplicações a correr. Clica numa imagem para a ver em grande.</p>
+        </header>
+
+        <!-- 01 Gestão Escolar -->
+        <article class="project">
+          <div class="project__gallery" data-gallery>
+            <button class="project__main" data-open>
+              <img src="assets/projetos/escolar-admin.webp" alt="Painel de administração da direção" width="1568" height="713" loading="lazy" />
+            </button>
+            <div class="thumbs">
+              <button class="is-active" data-src="assets/projetos/escolar-admin.webp" data-alt="Painel de administração da direção"><img src="assets/projetos/escolar-admin.webp" alt="" loading="lazy" /><span>Direção</span></button>
+              <button data-src="assets/projetos/escolar-aluno.webp" data-alt="Ficha do aluno com estatísticas de assiduidade por disciplina"><img src="assets/projetos/escolar-aluno.webp" alt="" loading="lazy" /><span>Aluno</span></button>
+              <button data-src="assets/projetos/escolar-professor.webp" data-alt="Área do professor com as turmas e os alunos"><img src="assets/projetos/escolar-professor.webp" alt="" loading="lazy" /><span>Professor</span></button>
+              <button data-src="assets/projetos/escolar-conversas.webp" data-alt="App Conversas com canais por turma"><img src="assets/projetos/escolar-conversas.webp" alt="" loading="lazy" /><span>Conversas</span></button>
+            </div>
+          </div>
+          <div class="project__body">
+            <p class="project__num">01 <span class="tag tag--accent">Projeto PAP</span></p>
+            <h3>Sistema de Gestão Escolar</h3>
+            <p>Plataforma web para escolas profissionais: presenças, sumários, notas, horários e justificação de faltas, com painéis próprios para aluno, professor, encarregado de educação, funcionário e direção.</p>
+            <ul class="points">
+              <li><strong>Várias escolas numa só instalação</strong>, cada uma isolada pelo seu código e domínio de email.</li>
+              <li>App <strong>Conversas</strong> com canais e grupos por turma, tarefas e mensagens privadas.</li>
+              <li>Cópias de segurança, testes automáticos e manual do utilizador.</li>
+            </ul>
+            <ul class="tags"><li>Node.js</li><li>MySQL</li><li>JavaScript</li><li>Chart.js</li></ul>
+            <a class="link" href="https://github.com/duenke324/pap1.0" target="_blank" rel="noopener">duenke324/pap1.0 ↗</a>
+          </div>
+        </article>
+
+        <!-- 02 Remind -->
+        <article class="project project--flip">
+          <div class="project__gallery" data-gallery>
+            <button class="project__main" data-open>
+              <img src="assets/projetos/remind-claro.webp" alt="Remind em tema claro, página com tarefas e roteiro" width="1280" height="820" loading="lazy" />
+            </button>
+            <div class="thumbs">
+              <button class="is-active" data-src="assets/projetos/remind-claro.webp" data-alt="Remind em tema claro"><img src="assets/projetos/remind-claro.webp" alt="" loading="lazy" /><span>Tema claro</span></button>
+              <button data-src="assets/projetos/remind-escuro.webp" data-alt="Remind em tema escuro"><img src="assets/projetos/remind-escuro.webp" alt="" loading="lazy" /><span>Tema escuro</span></button>
+              <button data-src="assets/projetos/remind-blocos.webp" data-alt="Menu de inserção de blocos"><img src="assets/projetos/remind-blocos.webp" alt="" loading="lazy" /><span>Blocos</span></button>
+              <button data-src="assets/projetos/remind-pesquisa.webp" data-alt="Pesquisa rápida entre páginas"><img src="assets/projetos/remind-pesquisa.webp" alt="" loading="lazy" /><span>Pesquisa</span></button>
+            </div>
+          </div>
+          <div class="project__body">
+            <p class="project__num">02 <span class="tag">App desktop</span></p>
+            <h3>Remind</h3>
+            <p>App desktop para Windows e macOS onde se escreve e organiza tudo em páginas feitas de blocos: notas, documentos e tarefas, com contas na cloud e sincronização.</p>
+            <ul class="points">
+              <li>Contas com <strong>verificação em dois passos</strong> por email e funcionamento <strong>offline</strong>.</li>
+              <li>Instaladores <code>.exe</code> e <code>.dmg</code> gerados e publicados com <strong>GitHub Actions</strong>.</li>
+              <li>Tema claro e escuro, pesquisa rápida e editor de blocos com atalhos.</li>
+            </ul>
+            <ul class="tags"><li>Electron</li><li>React</li><li>TypeScript</li><li>PostgreSQL</li></ul>
+            <div class="links">
+              <a class="link" href="https://github.com/duenke324/Remind" target="_blank" rel="noopener">duenke324/Remind ↗</a>
+              <a class="link" href="https://github.com/duenke324/Remind/releases/latest" target="_blank" rel="noopener">Transferir ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 03 MundialTravel -->
+        <article class="project">
+          <div class="project__gallery" data-gallery>
+            <button class="project__main" data-open>
+              <img src="assets/projetos/mundial-inicio.webp" alt="Página inicial do MundialTravel com globo 3D" width="1600" height="1000" loading="lazy" />
+            </button>
+            <div class="thumbs">
+              <button class="is-active" data-src="assets/projetos/mundial-inicio.webp" data-alt="Página inicial com globo 3D"><img src="assets/projetos/mundial-inicio.webp" alt="" loading="lazy" /><span>Início</span></button>
+              <button data-src="assets/projetos/mundial-voo.webp" data-alt="Animação do voo de Lisboa a Tóquio com cartão de embarque"><img src="assets/projetos/mundial-voo.webp" alt="" loading="lazy" /><span>Voo</span></button>
+              <button data-src="assets/projetos/mundial-roteiro.webp" data-alt="Roteiro de 9 dias no Japão ajustado ao orçamento"><img src="assets/projetos/mundial-roteiro.webp" alt="" loading="lazy" /><span>Roteiro</span></button>
+              <button data-src="assets/projetos/mundial-historia.webp" data-alt="Resumo da história de Portugal"><img src="assets/projetos/mundial-historia.webp" alt="" loading="lazy" /><span>História</span></button>
+            </div>
+          </div>
+          <div class="project__body">
+            <p class="project__num">03 <span class="tag">PWA</span></p>
+            <h3>MundialTravel</h3>
+            <p>App de viagens: escolhes um país, vês o avião a voar desde a tua cidade num globo 3D e recebes um roteiro dia a dia à medida do teu orçamento e dos dias que tens.</p>
+            <ul class="points">
+              <li>Motor de roteiros que escolhe cidades, ordena a rota e ajusta o estilo de viagem ao dinheiro disponível.</li>
+              <li>Voos, atrações, história, meteorologia e câmbio em tempo real para 28 países.</li>
+              <li>Instala-se no computador e no iPhone e <strong>funciona sem internet</strong>.</li>
+            </ul>
+            <ul class="tags"><li>React</li><li>TypeScript</li><li>Vite</li><li>Tailwind CSS</li><li>d3-geo</li></ul>
+            <p class="muted-note">Repositório privado</p>
+          </div>
+        </article>
+
+        <!-- 04 HelpDesk -->
+        <article class="project project--flip">
+          <div class="project__gallery" data-gallery>
+            <button class="project__main" data-open>
+              <img src="assets/projetos/helpdesk-chat.webp" alt="Portal HelpDesk com notícias e conversa de um pedido de ajuda" width="1600" height="1000" loading="lazy" />
+            </button>
+            <div class="thumbs">
+              <button class="is-active" data-src="assets/projetos/helpdesk-chat.webp" data-alt="Portal com notícias e conversa de um pedido"><img src="assets/projetos/helpdesk-chat.webp" alt="" loading="lazy" /><span>Funcionário</span></button>
+              <button data-src="assets/projetos/helpdesk-suporte.webp" data-alt="Painel de suporte a responder a um pedido"><img src="assets/projetos/helpdesk-suporte.webp" alt="" loading="lazy" /><span>Suporte</span></button>
+              <button data-src="assets/projetos/helpdesk-admin.webp" data-alt="Gestão de contas na administração"><img src="assets/projetos/helpdesk-admin.webp" alt="" loading="lazy" /><span>Admin</span></button>
+              <button data-src="assets/projetos/helpdesk-portal.webp" data-alt="Portal de notícias da empresa"><img src="assets/projetos/helpdesk-portal.webp" alt="" loading="lazy" /><span>Notícias</span></button>
+            </div>
+          </div>
+          <div class="project__body">
+            <p class="project__num">04 <span class="tag">Web</span></p>
+            <h3>HelpDesk</h3>
+            <p>Portal interno de empresa com notícias e pedidos de ajuda em tempo real, com três tipos de acesso: funcionários, suporte e administração.</p>
+            <ul class="points">
+              <li>Conversas de suporte <strong>em tempo real</strong>: atender, transferir, fechar com motivo e reabrir pedidos.</li>
+              <li>Regras de acesso na base de dados com <strong>Row Level Security</strong> e cargos com permissões.</li>
+              <li>Front-end sem frameworks, alojado na Vercel com funções de servidor.</li>
+            </ul>
+            <ul class="tags"><li>JavaScript</li><li>Supabase</li><li>PostgreSQL</li><li>Vercel</li></ul>
+            <p class="muted-note">Repositório privado</p>
+          </div>
+        </article>
+
+        <!-- 05 Gestão Global de Empresas -->
+        <article class="project project--compact">
+          <div class="project__body">
+            <p class="project__num">05 <span class="tag">Web</span></p>
+            <h3>Sistema de Gestão Global de Empresas</h3>
+            <p>Plataforma web que junta clientes, faturação, stock, funcionários e relatórios num só sistema, com perfis de acesso por função.</p>
+            <ul class="tags"><li>Node.js</li><li>MySQL</li><li>JavaScript</li></ul>
+          </div>
+          <ul class="modules" aria-label="Módulos">
+            <li>Clientes</li><li>Faturação</li><li>Stock</li><li>Funcionários</li><li>Relatórios</li><li>Perfis de acesso</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ PERCURSO ============ -->
+    <section id="percurso" class="section section--alt">
+      <div class="wrap two-col">
+        <div>
+          <header class="section__head">
+            <p class="eyebrow">Experiência</p>
+            <h2>Percurso</h2>
+          </header>
+          <ol class="timeline">
+            <li>
+              <span class="timeline__date">fev – mar 2026</span>
+              <h3>Estágio em HelpDesk · FSCH</h3>
+              <p>Estágio curricular através da Escola Profissional do Montijo.</p>
+            </li>
+            <li>
+              <span class="timeline__date">Em curso · até junho 2027</span>
+              <h3>Gestão e Programação de Sistemas Informáticos</h3>
+              <p>Curso profissional · Nível 4 (12.º ano) · Escola Profissional do Montijo.</p>
+            </li>
+          </ol>
+        </div>
+        <div>
+          <header class="section__head">
+            <p class="eyebrow">Línguas</p>
+            <h2>Comunicação</h2>
+          </header>
+          <ul class="langs">
+            <li><span>Português</span><b>Nativo</b><i style="--v:100%"></i></li>
+            <li><span>Inglês</span><b>Fluente</b><i style="--v:85%"></i></li>
+            <li><span>Espanhol</span><b>Básico</b><i style="--v:35%"></i></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ COMPETÊNCIAS ============ -->
+    <section id="competencias" class="section">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="eyebrow">Competências</p>
+          <h2>Com o que trabalho</h2>
+        </header>
+        <div class="skills">
+          <div class="skill"><h3>Linguagens</h3><ul class="tags"><li>JavaScript</li><li>TypeScript</li><li>Python</li><li>HTML</li><li>CSS</li><li>SQL</li></ul></div>
+          <div class="skill"><h3>Back-end e bases de dados</h3><ul class="tags"><li>Node.js</li><li>Express</li><li>MySQL</li><li>SQLite</li><li>PostgreSQL</li><li>XAMPP</li></ul></div>
+          <div class="skill"><h3>Front-end e desktop</h3><ul class="tags"><li>React</li><li>Vite</li><li>Electron</li></ul></div>
+          <div class="skill"><h3>Sistemas e infraestrutura</h3><ul class="tags"><li>Linux</li><li>Windows Server</li><li>Docker</li><li>Git</li><li>GitHub Actions</li></ul></div>
+          <div class="skill"><h3>Inteligência artificial</h3><ul class="tags"><li>Engenharia de prompts</li><li>IA no dia a dia</li></ul></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACTO ============ -->
+    <section id="contacto" class="section">
+      <div class="wrap">
+        <div class="contact">
+          <div>
+            <p class="eyebrow eyebrow--light">Contacto</p>
+            <h2>Vamos trabalhar juntos?</h2>
+            <p>Procuro integrar uma equipa de desenvolvimento de software, em regime remoto. O email é a forma mais rápida de falar comigo.</p>
+          </div>
+          <div class="contact__links">
+            <a href="mailto:henriquesimoes2008@gmail.com" class="btn btn--white">henriquesimoes2008@gmail.com</a>
+            <a href="https://github.com/duenke324" class="btn btn--outline-white" target="_blank" rel="noopener">github.com/duenke324 ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">© <span id="ano">2026</span> Henrique Simões · Feito à mão em HTML, CSS e JavaScript</div>
+  </footer>
+
+  <div class="lightbox" hidden>
+    <button class="lightbox__close" aria-label="Fechar">×</button>
+    <button class="lightbox__nav lightbox__prev" aria-label="Imagem anterior">‹</button>
+    <figure><img alt="" /><figcaption></figcaption></figure>
+    <button class="lightbox__nav lightbox__next" aria-label="Imagem seguinte">›</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
